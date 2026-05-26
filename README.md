@@ -1,1 +1,1 @@
-# xercise 2- Practice with Text Files
+This is a beginner console application demonstrates how to read text from a file using the StreamReader class in C#. It includes proper exception handling with try-catch-finally blocks to safely open, read, and close the file. The program reads all lines from a specified text file (Text1NotePad) and outputs them to the console.
